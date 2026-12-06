@@ -1,16 +1,35 @@
-Librerías utilizadas en el proyecto y comandos de instalación en Python:
+====================================================================
+CONFIGURACIÓN DEL ENTORNO VIRTUAL Y LIBRERÍAS DEL PROYECTO
+====================================================================
 
-1. TensorFlow / Keras (Construcción y entrenamiento de la Red Neuronal Convolucional)
-   Instalación: pip install tensorflow
+1. CREACIÓN Y ACTIVACIÓN DEL ENTORNO VIRTUAL (Windows / Python 3.14)
+--------------------------------------------------------------------
+# Crear el entorno virtual:
+python -m venv FundamentosIA
 
-2. OpenCV (Captura de video en tiempo real y procesamiento de fotogramas)
-   Instalación: pip install opencv-python
+# Activar el entorno virtual en PowerShell / VS Code:
+.\FundamentosIA\Scripts\Activate.ps1
 
-3. NumPy (Manejo de arreglos matriciales y normalización de imágenes)
-   Instalación: pip install numpy
+# (En caso de usar CMD):
+FundamentosIA\Scripts\activate.bat
 
-4. Matplotlib (Generación de gráficas de precisión y pérdida)
-   Instalación: pip install matplotlib
 
-5. SciPy / Pillow (Soporte para ImageDataGenerator y lectura de imágenes)
-   Instalación: pip install scipy pillow
+2. LIBRERÍAS NECESARIAS Y COMANDOS DE INSTALACIÓN
+--------------------------------------------------------------------
+* TensorFlow y Keras (Construcción y entrenamiento de la Red Neuronal Convolucional):
+  pip install tensorflow
+
+* OpenCV (Captura de cámara web en tiempo real y procesamiento de fotogramas):
+  pip install opencv-python
+
+* NumPy (Manejo de arreglos matriciales y normalización de imágenes):
+  pip install numpy
+
+* Matplotlib (Generación de gráficas de precisión y pérdida):
+  pip install matplotlib
+
+* SciPy y Pillow (Soporte para ImageDataGenerator y lectura de imágenes):
+  pip install scipy pillow
+
+* Jupyter / IPyKernel (Para ejecutar el notebook en Visual Studio Code):
+  pip install ipykernel
