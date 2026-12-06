@@ -1,0 +1,16 @@
+Librerías utilizadas en el proyecto y comandos de instalación en Python:
+
+1. TensorFlow / Keras (Construcción y entrenamiento de la Red Neuronal Convolucional)
+   Instalación: pip install tensorflow
+
+2. OpenCV (Captura de video en tiempo real y procesamiento de fotogramas)
+   Instalación: pip install opencv-python
+
+3. NumPy (Manejo de arreglos matriciales y normalización de imágenes)
+   Instalación: pip install numpy
+
+4. Matplotlib (Generación de gráficas de precisión y pérdida)
+   Instalación: pip install matplotlib
+
+5. SciPy / Pillow (Soporte para ImageDataGenerator y lectura de imágenes)
+   Instalación: pip install scipy pillow
