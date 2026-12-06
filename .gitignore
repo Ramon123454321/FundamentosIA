@@ -5,7 +5,7 @@ Scripts/
 share/
 pyvenv.cfg
 
-# Ignorar imágenes pesadas y modelos de más de 100 MB
+# Ignorar imágenes pesadas y modelos
 datos/
 datos1/
 datos2/
