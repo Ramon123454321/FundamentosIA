@@ -1,0 +1,13 @@
+# Ignorar carpetas del entorno virtual
+Include/
+Lib/
+Scripts/
+share/
+pyvenv.cfg
+
+# Ignorar imágenes pesadas y modelos de más de 100 MB
+datos/
+datos1/
+datos2/
+*.keras
+*.h5
